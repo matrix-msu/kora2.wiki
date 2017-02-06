@@ -7,12 +7,15 @@ Before you get started using KORA, here are some terms/organizational structures
 KORA works by allowing users to create _digital records_ about _digital objects_ which have rich and useful _metadata_.
 
 _Digital Objects_
+
 Digital objects are artifacts that are stored in a digital format. Examples include images, audio files, PDFs, videos, etc. KORA is specifically designed to store digital objects.
 
 _Digital Records_
+
 These digital objects are then given metadata and made into a digital record. This digital record contains the digital object itself, along with descriptive information about the object (metadata), such as its author, where it was found, and its current location. Together these records make a digital database that is searchable and shareable.
 
 _Metadata_
+
 Metadata is structured information about a digital object that makes it easy to locate, access and use. If this tutorial were a digital object, for example, the metadata about it could include things like who wrote it, where it was authored, date of authorship, type of paper, font face used, number of pages, etc. In KORA metadata is organized in projects, schemes, collections, and controls and then made into a digital record.
 
  
