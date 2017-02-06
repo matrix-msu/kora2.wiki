@@ -1,4 +1,4 @@
-**KORA Basics**
+## KORA Basics
 
 Before you get started using KORA, here are some terms/organizational structures that you need to be aware of.
 
