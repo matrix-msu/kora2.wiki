@@ -2,7 +2,7 @@
 
 Before you get started using KORA, here are some terms/organizational structures that you need to be aware of.
 
-**Digital Objects, Digital Records, and Metadata**
+### Digital Objects, Digital Records, and Metadata
 
 KORA works by allowing users to create _digital records_ about _digital objects_ which have rich and useful _metadata_.
 
