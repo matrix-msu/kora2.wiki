@@ -1,6 +1,7 @@
 Before you can perform any functions in KORA, you need to be logged in to the system.
 
 1. Open your browser and Go to the KORA website.
+
 Matrix’s main installation of KORA is at www.kora.matrix.msu.edu , KORA’s web address (or URL).
 
 Note: If the website doesn’t load or you get an error message, make sure that you’ve entered the web address correctly (check spelling, capitalization, punctuation, etc.) If that doesn’t solve the problem, there may be a problem with your Internet connection.
