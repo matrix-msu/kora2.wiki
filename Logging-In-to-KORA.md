@@ -30,4 +30,4 @@ Before you can perform any functions in KORA, you need to be logged in to the sy
 
     If you’ve misspelled or mis-entered your username or password, KORA will take you to a new screen. A red error message, “Username/Password Incorrect” will appear at the top of the page. Verify your username and password, re-enter that information, and try again. If this problem persists, we recommend deleting your browser’s history, cache, and cookies, and then resetting your username/password by clicking the “I forgot my username/password” link.
 
-    If you’ve entered your username or password correctly, KORA will take you to your project dashboard. You are now officially logged in to KORA.
+If you’ve entered your username or password correctly, KORA will take you to your project dashboard. You are now officially logged in to KORA.
