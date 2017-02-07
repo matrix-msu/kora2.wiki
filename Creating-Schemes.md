@@ -14,7 +14,7 @@ To the left of your screen, there will be a vertical navigation menu with multip
 4. **Enter** the Scheme’s Name
 Type out the name of your new scheme. This name should be descriptive without being verbose. Users will have to select between multiple schemes when adding records, so it’s important that you name your scheme in a way that will be easy for them to identify. If, for example, your project was creating digital records for books, magazines, and newspapers, you could entitle this scheme “Books” to let users know that this is the place to enter records about books.
 
-_Note:_ This field has a maximum length of 225 characters and is a required field. KORA will not allow you to create an un-named scheme.
+    _Note:_ This field has a maximum length of 225 characters and is a required field. KORA will not allow you to create an un-named scheme.
 
 5. **Enter **the Scheme’s Description
 Use this box to briefly describe the purpose of this scheme. Try to be descriptive without being verbose. The scheme description will appear in the user’s interface so use this field to give them guidance on which scheme to use. A good description, using the example above, could be something like: “Use this scheme to enter information about books found in our museum’s library.”
