@@ -1,6 +1,6 @@
 Once you have your scheme, you can start adding metadata fields that will determine what kind of information is collected and organized in your digital records. A collection is a grouping of controls that makes a page of information in a scheme in the data-entry process. Collections help you break down all the information you need into smaller, manageable sections.
 
-1. ### Select a Scheme
+1. Select a Scheme
 
     Choose which scheme you wish to make collections for. You can access all your created schemes from the left-hand, vertical navigation bar. Find the “Scheme” heading and click “Select a Scheme.” All the schemes that you’ve created will now appear in your administrative workspace. Select a scheme by clicking on its name.
 
