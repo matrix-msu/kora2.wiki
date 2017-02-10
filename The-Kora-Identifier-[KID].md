@@ -1,0 +1,1 @@
+The KORA Identifier (kid) is a three-part identification system. The first number is the project ID, the second number is the scheme ID, and the third number is the individual record ID. For example, if the ID number is 3-4-2, 3 serves as the project ID number, 4 is the scheme ID, and 2 is the individual record ID.
